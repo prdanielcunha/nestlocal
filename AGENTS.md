@@ -17,3 +17,9 @@ Current conformance: NestLocal already provides native Google entry. Its API aut
 ## Initial zero-cost policy
 
 Owner decision, 2026-10-18: the project starts with zero cost. Do not provision or enable services/features that introduce new charges. Managed backups, paid restore drills and other paid additions are deferred until the project earns a profit and the owner explicitly approves their costs. Profit alone is not authorization. Keep these items in the administrator's future improvements plan; do not auto-activate them or repeatedly request activation while this policy remains in force. Preserve existing ecosystem resources, user data, access and subscriptions; this policy does not authorize disabling or deleting shared infrastructure.
+
+## Autoridade comercial MillionsNest — leitura obrigatória
+
+Antes de modificar preços, produtos, serviços, planos, promoções, vitrine, orçamento, checkout ou atendimento comercial, leia a [norma comercial permanente do Hub](https://github.com/prdanielcunha/millionsnest/blob/main/docs/ECOSYSTEM_COMMERCIAL_CATALOG_STANDARD.md). A assinatura SaaS do NestLocal permanece no catálogo do Hub (`prdanielcunha/millionsnest/src/lib/pricingCatalog.ts`) e Stripe efetivo; alterações exigem checkout e entitlements validados. Preços de serviços, orçamento e catálogo dos prestadores são dados do tenant, não preços da MillionsNest, e permanecem sob autoridade do prestador. Não migrar esses dados para catálogo global.
+
+Não crie tabelas comerciais paralelas. Preserve contratos existentes, regras de segurança e release deste repositório; valide a fonte vigente e a paridade dos canais. Esta diretriz não autoriza novas cobranças ou mudanças de infraestrutura.

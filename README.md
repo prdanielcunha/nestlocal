@@ -38,3 +38,9 @@ e administrada pelo Hub MillionsNest. O pagamento do serviço entre consumidor e
 prestador continua externo (PIX, cartão ou outro canal definido pelo prestador).
 
 Veja [docs/COMMERCIAL_PILOT.md](docs/COMMERCIAL_PILOT.md).
+
+## Autoridade comercial MillionsNest — leitura obrigatória
+
+Antes de modificar preços, produtos, serviços, planos, promoções, vitrine, orçamento, checkout ou atendimento comercial, leia a [norma comercial permanente do Hub](https://github.com/prdanielcunha/millionsnest/blob/main/docs/ECOSYSTEM_COMMERCIAL_CATALOG_STANDARD.md). A assinatura SaaS do NestLocal permanece no catálogo do Hub (`prdanielcunha/millionsnest/src/lib/pricingCatalog.ts`) e Stripe efetivo; alterações exigem checkout e entitlements validados. Preços de serviços, orçamento e catálogo dos prestadores são dados do tenant, não preços da MillionsNest, e permanecem sob autoridade do prestador. Não migrar esses dados para catálogo global.
+
+Não crie tabelas comerciais paralelas. Preserve contratos existentes, regras de segurança e release deste repositório; valide a fonte vigente e a paridade dos canais. Esta diretriz não autoriza novas cobranças ou mudanças de infraestrutura.
