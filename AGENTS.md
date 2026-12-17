@@ -1,5 +1,7 @@
 # AGENTS.md — NestLocal
 
+Para retomar o projeto, consulte [docs/HANDOFF.md](docs/HANDOFF.md). As regras existentes continuam canônicas.
+
 ## Repository discipline
 
 Read the real code, tests, deployment configuration and current product docs before changing behavior. Prefer small reversible changes, preserve server-side authorization, multi-tenancy and production behavior, and do not introduce secrets or privileged client-side bypasses.
